@@ -4,7 +4,7 @@ MERN Stack Trainee at Apnitor Solutions, Mohali. BCA graduate.
 
 ## Skills
 
-- **Frontend:** HTML, CSS, JavaScript, React, TypeScript, Tailwind CSS
+- **Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS
 - **Backend:** Node.js, Express.js, REST APIs, JWT authentication, bcrypt
 - **Database:** MongoDB, Mongoose
 - **Tools:** Git, GitHub
@@ -18,4 +18,4 @@ MERN Stack Trainee at Apnitor Solutions, Mohali. BCA graduate.
 
 ## Contact
 
-[GitHub](https://github.com/manoj2161) · [LinkedIn](https://www.linkedin.com/in/manoj-kumar-811245200) · thakurmanu065@gmail.com
+[GitHub](https://github.com/manoj2161) · [LinkedIn](https://www.linkedin.com/in/manoj-kumar-811245200) · manojjjj67@gmail.com
